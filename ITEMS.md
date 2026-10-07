@@ -1,4 +1,4 @@
-schema: 2
+schema: 6
 baseline: 12
 added: 0
 compacted: 0
