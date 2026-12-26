@@ -19,7 +19,7 @@
   dev-notes/OBSERVATIONS.md (write target during use, never a load).
 - **Release**: version bump in `plugin/.claude-plugin/plugin.json`,
   commit + push, marketplace update, operator `/reload-plugins`
-  (skill-craft `/release-plugin` covers the checklist).
+  (checklist: `claude/runbooks/release-plugin.md` in dotfiles).
 
 ## Legacy carrier
 
